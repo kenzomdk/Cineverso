@@ -1,0 +1,109 @@
+.recomendar-form {
+    width: 100%;
+    max-width: 650px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.08);
+    padding: 30px;
+    border-radius: 16px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 0 15px rgba(0,0,0,0.25);
+}
+
+.recomendar-form label {
+    display: block;
+    color: #fff;
+    font-size: 16px;
+    margin-bottom: 6px;
+    font-weight: 500;
+}
+
+.recomendar-form input,
+.recomendar-form select,
+.recomendar-form textarea {
+    width: 100%;
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.25);
+    padding: 12px 14px;
+    border-radius: 10px;
+    margin-bottom: 18px;
+    color: #fff;
+    font-size: 16px;
+    outline: none;
+    transition: 0.2s ease;
+}
+
+.recomendar-form input:focus,
+.recomendar-form select:focus,
+.recomendar-form textarea:focus {
+    border-color: #fff;
+    background: rgba(255,255,255,0.22);
+}
+
+.recomendar-form textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.cards-grid {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 25px;
+}
+
+.movie-card {
+    background: rgba(255,255,255,0.08);
+    border-radius: 16px;
+    padding: 18px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 0 12px rgba(0,0,0,0.25);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: #fff;
+}
+
+.movie-card h3 {
+    font-size: 20px;
+    color: #fff;
+}
+
+.movie-card .genre {
+    font-size: 14px;
+    opacity: 0.8;
+    margin-bottom: 10px;
+}
+
+.movie-card .synopsis {
+    font-size: 15px;
+    line-height: 1.5;
+    opacity: .9;
+}
+
+.movie-buttons {
+    margin-top: 15px;
+}
+
+.movie-buttons .btn.small {
+    font-size: 15px;
+    padding: 8px 14px;
+    border-radius: 10px;
+}
+
+.movie-buttons .danger {
+    background: rgba(255,60,60,0.8);
+}
+
+.movie-buttons .danger:hover {
+    background: rgba(255,30,30,0.9);
+}
+
+@media (max-width: 600px) {
+    .recomendar-form {
+        padding: 22px;
+    }
+
+    .movie-card {
+        padding: 15px;
+    }
+}
